@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.so
+*.h5
+*.db
+.env
+venv/
+env/
+.venv/
+uploads/*
+processed/*
+!uploads/.gitkeep
+!processed/.gitkeep
+.pytest_cache/
+.idea/
+.vscode/
